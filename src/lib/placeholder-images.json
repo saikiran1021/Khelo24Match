@@ -275,6 +275,30 @@
       "description": "Wheel of Fortune game",
       "imageUrl": "https://images.unsplash.com/photo-1501177923572-51f2c79bbc9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmb3J0dW5lJTIwd2hlZWx8ZW58MHx8fHwxNzYxNDY2NDQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "fortune wheel"
+    },
+    {
+      "id": "splash-1",
+      "description": "Splash screen image 1",
+      "imageUrl": "https://images.unsplash.com/photo-1541892026883-4217b998e948?w=1200&h=800&fit=crop",
+      "imageHint": "casino lights"
+    },
+    {
+      "id": "splash-2",
+      "description": "Splash screen image 2",
+      "imageUrl": "https://images.unsplash.com/photo-1517022419344-97a02a4623e8?w=1200&h=800&fit=crop",
+      "imageHint": "poker chips"
+    },
+    {
+      "id": "splash-3",
+      "description": "Splash screen image 3",
+      "imageUrl": "https://images.unsplash.com/photo-1520732854343-782787d559a4?w=1200&h=800&fit=crop",
+      "imageHint": "roulette wheel"
+    },
+    {
+      "id": "splash-4",
+      "description": "Splash screen image 4",
+      "imageUrl": "https://images.unsplash.com/photo-1543168832-73132d733156?w=1200&h=800&fit=crop",
+      "imageHint": "slot machine"
     }
   ]
 }

@@ -85,4 +85,11 @@ export const heroData = {
   welcomeBonus: getImage('welcome-bonus'),
   affiliatePartnership: getImage('affiliate-partnership'),
   referralBonus: getImage('referral-bonus'),
-}
+};
+
+export const splashImages: Image[] = [
+    getImage('splash-1'),
+    getImage('splash-2'),
+    getImage('splash-3'),
+    getImage('splash-4'),
+];
