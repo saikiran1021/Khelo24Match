@@ -69,8 +69,8 @@ const allGames: Game[] = [
   { id: 'wheel-of-fortune', title: 'Wheel of Fortune', image: getImage('wheel-of-fortune') },
 ];
 
-export const recommendedGames: Game[] = allGames.slice(0, 20);
-export const otherGames: Game[] = allGames.slice(20);
+export const recommendedGames: Game[] = allGames.slice(0, 12);
+export const otherGames: Game[] = allGames.slice(12);
 
 export const recentWins: RecentWin[] = [
   { id: '1', user: 'MEH****11', amount: '24,682.67', game: '9K Yeti', avatar: getImage('avatar-1'), gameImage: getImage('9k-yeti') },
@@ -91,5 +91,4 @@ export const splashImages: Image[] = [
     getImage('splash-1'),
     getImage('splash-2'),
     getImage('splash-3'),
-    getImage('splash-4'),
 ];

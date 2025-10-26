@@ -24,7 +24,7 @@ export function SplashScreen({ images, onComplete }: SplashScreenProps) {
 
     const imageTimer = setTimeout(() => {
       setCurrentImageIndex((prev) => prev + 1);
-    }, 5000); // 5 seconds per image
+    }, 3000); // 3 seconds per image
 
     return () => clearTimeout(imageTimer);
   }, [currentImageIndex, images.length, onComplete]);
@@ -52,8 +52,8 @@ export function SplashScreen({ images, onComplete }: SplashScreenProps) {
           />
         ))}
       </div>
-       <div className="absolute bottom-10 left-1/2 -translate-x-1/2">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white drop-shadow-lg">
+       <div className="absolute inset-0 flex items-center justify-center bg-black/50">
+          <h1 className="text-4xl md:text-6xl font-bold tracking-tight text-white drop-shadow-lg animate-pulse">
               <span className="bg-gradient-to-r from-blue-400 to-green-400 bg-clip-text text-transparent">
                 Khelo24Match
               </span>

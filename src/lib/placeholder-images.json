@@ -201,7 +201,7 @@
     {
       "id": "winmatch-ez-roulette",
       "description": "Winmatch EZ Dealer Roulette game",
-      "imageUrl": "https://images.unsplash.com/photo-1620459769499-05ec2f3533d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZWFsZXIlMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE0NjY0NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1620459769499-05ec2f3533d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZWFsZXIlMjByb3VsZXR0ZXxlbnwwfHx8fDE3NjE0NjY0NDh8MA&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "dealer roulette"
     },
     {
@@ -231,7 +231,7 @@
     {
       "id": "gonzos-quest",
       "description": "Gonzo's Quest game",
-      "imageUrl": "https://images.unsplash.com/photo-1735406429572-dd3e537db7ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhenRlYyUyMHF1ZXN0fGVufDB8fHx8MTc2MTQ2NjQ0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1735406429572-dd3e537db7ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhemRlYyUyMHF1ZXN0fGVufDB8fHx8MTc2MTQ2NjQ0OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "aztec quest"
     },
     {
@@ -267,7 +267,7 @@
     {
       "id": "jetx",
       "description": "JetX game",
-      "imageUrl": "https://images.unsplash.com/photo-1620187136122-ecb5eff2bd46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqZXQlMjBnYW1lfGVufDB8fHx8MTc2MTQ2NjQ0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1620187136122-ecb5eff2bd46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqZXQlMjBnYW1lfGVufDB8fHx8MTc2MTQ2NjQ0OHww&ixlib-rb-4.1.0&q=80&w=1080",
       "imageHint": "jet game"
     },
     {
@@ -279,26 +279,20 @@
     {
       "id": "splash-1",
       "description": "Splash screen image 1",
-      "imageUrl": "https://images.unsplash.com/photo-1541892026883-4217b998e948?w=1200&h=800&fit=crop",
+      "imageUrl": "https://th.bing.com/th/id/OIP.Si05RIjEfobE3S_MpqJzgwHaE8?w=270&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3",
       "imageHint": "casino lights"
     },
     {
       "id": "splash-2",
       "description": "Splash screen image 2",
-      "imageUrl": "https://images.unsplash.com/photo-1517022419344-97a02a4623e8?w=1200&h=800&fit=crop",
+      "imageUrl": "https://wallpaperaccess.com/full/1634607.jpg",
       "imageHint": "poker chips"
     },
     {
       "id": "splash-3",
       "description": "Splash screen image 3",
-      "imageUrl": "https://images.unsplash.com/photo-1520732854343-782787d559a4?w=1200&h=800&fit=crop",
+      "imageUrl": "https://tse4.mm.bing.net/th/id/OIP.T0cZZuZyHhqYG2H1nPzXqQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
       "imageHint": "roulette wheel"
-    },
-    {
-      "id": "splash-4",
-      "description": "Splash screen image 4",
-      "imageUrl": "https://images.unsplash.com/photo-1543168832-73132d733156?w=1200&h=800&fit=crop",
-      "imageHint": "slot machine"
     }
   ]
 }
