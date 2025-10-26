@@ -8,15 +8,16 @@ export function HeroSection() {
     <div className="space-y-6">
       <Card className="overflow-hidden border-0">
         <CardContent className="p-0">
-          <div className="relative bg-gradient-to-br from-pink-500 via-purple-600 to-indigo-700 text-white p-6 md:p-8">
+          <div className="relative text-white p-6 md:p-8">
             <div className="absolute inset-0">
               <Image
                 src={heroData.heroBanner.src}
                 alt={heroData.heroBanner.hint}
                 data-ai-hint={heroData.heroBanner.hint}
                 fill
-                className="object-cover opacity-20"
+                className="object-cover opacity-30"
               />
+               <div className="absolute inset-0 bg-black/40" />
             </div>
             <div className="relative z-10 flex flex-col md:flex-row gap-6 items-center">
               <div className="flex-shrink-0">
