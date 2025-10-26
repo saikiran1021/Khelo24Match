@@ -32,8 +32,8 @@ const getImage = (id: string): Image => {
 const allGames: Game[] = [
   { id: 'unlimited-blackjack', title: 'Unlimited Blackjack', image: getImage('unlimited-blackjack'), isLive: true },
   { id: 'royal-roulette', title: 'Royal Roulette', image: getImage('royal-roulette'), isLive: true },
-  { id: '80-fruit-dash', title: '80 Fruit Dash', image: getImage('80-fruit-dash') },
-  { id: 'crossfire-chicken', title: 'CrossFire Chicken x5000', image: getImage('crossfire-chicken') },
+  { id: 'ipl', title: 'IPL', image: getImage('ipl') },
+  { id: 'flight-game', title: 'Flight', image: getImage('flight-game') },
   { id: 'lucky-chicken-crossing', title: 'Lucky Chicken Crossing', image: getImage('lucky-chicken-crossing') },
   { id: 'royal-andar-bahar', title: 'Royal Andar Bahar', image: getImage('royal-andar-bahar'), isLive: true },
   { id: 'royal-teen-patti', title: 'Royal Bet on Teen Patti', image: getImage('royal-teen-patti') },
